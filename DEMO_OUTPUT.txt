@@ -1,0 +1,66 @@
+STRUCTURAL DESIGN PATTERNS - JAVA DEMONSTRATION
+
+==================================================
+1. ADAPTER
+==================================================
+Legacy sensor: 77.0 F
+Application receives: 25.0 C
+Result: incompatible interfaces now collaborate through the adapter.
+
+==================================================
+2. BRIDGE
+==================================================
+EMAIL to student@university.edu: [INFO] Assignment was uploaded
+SMS to +40-700-000-000: [URGENT] SUBMISSION DEADLINE IS NEAR
+Result: alert type and delivery channel changed independently.
+
+==================================================
+3. COMPOSITE
+==================================================
++ structural-patterns (18 KB total)
+  - README.md (4 KB)
+  + src (14 KB total)
+    - Main.java (6 KB)
+    - AdapterDemo.java (8 KB)
+Uniform size operation on the entire tree: 18 KB
+Result: leaves and composites are treated uniformly.
+
+==================================================
+4. DECORATOR
+==================================================
+Basic: Espresso = EUR 2.00
+Decorated: Espresso, milk, caramel = EUR 3.20
+Result: behavior was added by wrapping the object, not modifying it.
+
+==================================================
+5. FACADE
+==================================================
+Booking one trip to Rome for 3 nights...
+Flight reserved: FL-204-ROM
+Hotel reserved: HT-3N-ROM
+Payment approved: EUR 375.00
+Trip booking completed through one facade operation.
+Result: subsystem complexity is hidden from the client.
+
+==================================================
+6. FLYWEIGHT
+==================================================
+Draw Oak   tree at (10,20), color=green, texture=rough
+Draw Oak   tree at (35,45), color=green, texture=rough
+Draw Pine  tree at (60,25), color=dark green, texture=scaly
+Draw Oak   tree at (80,70), color=green, texture=rough
+Tree objects: 4; shared TreeType objects: 2
+Result: repeated intrinsic state is shared to reduce memory use.
+
+==================================================
+7. PROXY
+==================================================
+The real document is not loaded when the proxy is created.
+Access denied for guest
+Loading confidential file from storage: exam-results.pdf
+Proxy audit: authorized access by professor
+Displaying exam-results.pdf for professor
+Result: the proxy adds access control, auditing, and lazy loading.
+
+All structural pattern demonstrations completed successfully.
+
